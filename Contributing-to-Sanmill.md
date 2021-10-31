@@ -100,7 +100,7 @@ The people who may need to know are the ones whose code you are butchering.  The
 
 > Know the status of your commit after submission
 
-You can use Git itself to find out when your commit is merged in master. `git pull --rebase` will automatically skip already-applied patches and let you know. This works only if you rebase on top of the branch in which your commit has been merged (i.e., it will not tell you if your Git commit is merged in `dev` if you rebase on top of master).
+You can use Git itself to find out when your commit is merged in master. `git pull --rebase` will automatically skip already-applied Git commits and let you know. This works only if you rebase on top of the branch in which your commit has been merged (i.e., it will not tell you if your Git commit is merged in `dev` if you rebase on top of master).
 
 ## GitHub CI
 
