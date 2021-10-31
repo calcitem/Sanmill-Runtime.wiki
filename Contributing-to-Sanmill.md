@@ -20,14 +20,13 @@ In general, always base your work on the oldest branch that your change is relev
 
 * A bugfix should be based on `maint` in general. If the bug is not present in `maint`, base it on `master`. For a bug that's not yet in `master`, find the topic that introduces the regression and base your work on the tip of the topic.
   
-* A new feature should be based on `master` in general if the new feature depends on a topic in `seen`, but not in `master`, base your work on the tip of that topic.
+* A new feature should be based on `master` in general if the new feature depends on a topic in `dev`, but not in `master`, base your work on the tip of that topic.
   
 * Corrections and enhancements to a topic not yet in `master` should be based on the tip of that topic. If the topic has not been merged to `dev`, it's alright to add a note to squash minor corrections into the series.
   
 * In the exceptional case that a new feature depends on several topics not in `master`, start working on `dev` privately and create pull requests for discussion. Before the final merge, you may have to wait until some of the dependent topics graduate to `master`, and rebase your work.
-  
 
-To find the tip of a topic branch, run `git log --first-parent master..seen` and look for the merge commit. The second parent of this commit is the tip of the topic branch.
+To find the tip of a topic branch, run `git log --first-parent master..dev` and look for the merge commit. The second parent of this commit is the tip of the topic branch.
 
 ## Separate commits
 
@@ -97,13 +96,13 @@ The people who may need to know are the ones whose code you are butchering.  The
 
 6. The topic branch is merged or rebased to `dev`, cooked further, and eventually graduates to `master`.
 
-At any time between the (2)-(3) cycle, the maintainer may pick it up from the pull request and queue it to `seen` to make it easier for people to play with it without having to pick up and apply the patch to their trees themselves.
+At any time between the (2)-(3) cycle.
 
 ## Commit status
 
 > Know the status of your commit after submission
 
-You can use Git itself to find out when your commit is merged in master. `git pull --rebase` will automatically skip already-applied patches and let you know. This works only if you rebase on top of the branch in which your commit has been merged (i.e., it will not tell you if your patch is merged in `seen` if you rebase on top of master).
+You can use Git itself to find out when your commit is merged in master. `git pull --rebase` will automatically skip already-applied patches and let you know. This works only if you rebase on top of the branch in which your commit has been merged (i.e., it will not tell you if your Git commit is merged in `dev` if you rebase on top of master).
 
 ## GitHub CI
 
