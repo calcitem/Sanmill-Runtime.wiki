@@ -22,9 +22,9 @@ In general, always base your work on the oldest branch that your change is relev
   
 * A new feature should be based on `master` in general if the new feature depends on a topic in `seen`, but not in `master`, base your work on the tip of that topic.
   
-* Corrections and enhancements to a topic not yet in `master` should be based on the tip of that topic. If the topic has not been merged to `next`, it's alright to add a note to squash minor corrections into the series.
+* Corrections and enhancements to a topic not yet in `master` should be based on the tip of that topic. If the topic has not been merged to `dev`, it's alright to add a note to squash minor corrections into the series.
   
-* In the exceptional case that a new feature depends on several topics not in `master`, start working on `next` or `seen` privately and create pull requests for discussion. Before the final merge, you may have to wait until some of the dependent topics graduate to `master`, and rebase your work.
+* In the exceptional case that a new feature depends on several topics not in `master`, start working on `dev` privately and create pull requests for discussion. Before the final merge, you may have to wait until some of the dependent topics graduate to `master`, and rebase your work.
   
 
 To find the tip of a topic branch, run `git log --first-parent master..seen` and look for the merge commit. The second parent of this commit is the tip of the topic branch.
@@ -76,7 +76,7 @@ Describe your changes in imperative mood, e.g., "Make xyzzy do frotz" instead of
 
 ## Review commit
 
-Please make sure your commit does not add commented-out debugging code or include any extra files which do not relate to what your commit is trying to achieve. Make sure to review your commit after generating it to ensure accuracy.  Before sending it out, please make sure it cleanly applies to the `master` branch head.  If you are preparing a work based on the "next" branch, that is fine, but please mark it as such.
+Please make sure your commit does not add commented-out debugging code or include any extra files which do not relate to what your commit is trying to achieve. Make sure to review your commit after generating it to ensure accuracy.  Before sending it out, please make sure it cleanly applies to the `master` branch head.  If you are preparing a work based on the "dev" branch, that is fine, but please mark it as such.
 
 ## Commit flow
 
@@ -95,7 +95,7 @@ The people who may need to know are the ones whose code you are butchering.  The
 
 5. The pull request forms consensus that the last round of your commit is good. 
 
-6. The topic branch is merged or rebased to `next`, cooked further, and eventually graduates to `master`.
+6. The topic branch is merged or rebased to `dev`, cooked further, and eventually graduates to `master`.
 
 At any time between the (2)-(3) cycle, the maintainer may pick it up from the pull request and queue it to `seen` to make it easier for people to play with it without having to pick up and apply the patch to their trees themselves.
 
