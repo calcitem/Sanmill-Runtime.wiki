@@ -1,6 +1,6 @@
 ## Contributing to Sanmill
 
-Thanks for taking the time to contribute to Sanmill! 
+Thanks for taking the time to contribute to Sanmill!
 
 Nevertheless, you can use [GitHub](https://github.com/calcitem/Sanmill) to send your Pull Requests commits to us conveniently.
 
@@ -10,7 +10,7 @@ Your friendly Sanmill community!
 
 # Submission guidelines
 
-Here are some guidelines for people who want to contribute their code to this software. 
+Here are some guidelines for people who want to contribute their code to this software.
 
 ## Base branch
 
@@ -19,11 +19,11 @@ Here are some guidelines for people who want to contribute their code to this so
 In general, always base your work on the oldest branch that your change is relevant to.
 
 * A bugfix should be based on `maint` in general. If the bug is not present in `maint`, base it on `master`. For a bug that's not yet in `master`, find the topic that introduces the regression and base your work on the tip of the topic.
-  
+
 * A new feature should be based on `master` in general if the new feature depends on a topic in `dev`, but not in `master`, base your work on the tip of that topic.
-  
+
 * Corrections and enhancements to a topic not yet in `master` should be based on the tip of that topic. If the topic has not been merged to `dev`, it's alright to add a note to squash minor corrections into the series.
-  
+
 * In the exceptional case that a new feature depends on several topics not in `master`, start working on `dev` privately and create pull requests for discussion. Before the final merge, you may have to wait until some of the dependent topics graduate to `master`, and rebase your work.
 
 To find the tip of a topic branch, run `git log --first-parent master..dev` and look for the merge commit. The second parent of this commit is the tip of the topic branch.
@@ -38,7 +38,7 @@ Explain the change(s) that is detailed enough to judge if it is good to do witho
 
 If your description starts to get too long, that's a sign that you probably need to split up your Git commit to finer-grained pieces. That being said, Git commits that plainly describe the things that help reviewers check the commit and future maintainers understand the code is the most beautiful commits.  Descriptions that summarize the point in the subject well and describe the motivation for the change, the approach is taken by the change, and, if relevant, how this differs substantially from the prior version are all good things to have.
 
-Make sure that you have tests for the bug you are fixing. 
+Make sure that you have tests for the bug you are fixing.
 
 ## Whitespace check
 
@@ -66,7 +66,7 @@ The body should provide a meaningful commit message, which:
 * Explains the problem the change tries to solve, i.e., what is wrong with the current code without the change.
 
 * Justifies how the change solves the problem, i.e., why the result is better.
-  
+
 * Alternate solutions considered but discarded if any.
 
 ## Imperative mood
@@ -86,13 +86,13 @@ Here is an ideal commit flow for this project the current maintainer suggests to
 1. You come up with an itch.  You code it up.
 2. A topic branch is created with the commit, creates a pull request, and assigns people who may need to know about the change.
 
-The people who may need to know are the ones whose code you are butchering.  These people happen to be the ones who are most likely to be knowledgeable enough to help you, but they have no obligation to help you (i.e., you ask for help, don't demand). 
+The people who may need to know are the ones whose code you are butchering.  These people happen to be the ones who are most likely to be knowledgeable enough to help you, but they have no obligation to help you (i.e., you ask for help, don't demand).
 
 3. You get comments and suggestions for improvements.  You may even get them in an "on top of your change" commit form.
 
 4. Polish, refine, and re-push.  Go back to step (2).
 
-5. The pull request forms consensus that the last round of your commit is good. 
+5. The pull request forms consensus that the last round of your commit is good.
 
 6. The topic branch is merged or rebased to `dev`, cooked further, and eventually graduates to `master`.
 
@@ -115,4 +115,3 @@ CI will run after the initial setup whenever you push new changes to your fork o
 If a branch did not pass all test cases, then it is marked with a red cross. In that case, you can click on the failing job. You can also download "Artifacts" which are tarred (or zipped) archives with test data relevant for debugging.
 
 Then fix the problem and push your fix to your GitHub fork. This will trigger a new CI build to ensure all tests pass.
-
