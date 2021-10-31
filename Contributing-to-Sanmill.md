@@ -75,7 +75,7 @@ Describe your changes in imperative mood, e.g., "Make xyzzy do frotz" instead of
 
 ## Review commit
 
-Please make sure your commit does not add commented-out debugging code or include any extra files which do not relate to what your commit is trying to achieve. Make sure to review your commit after generating it to ensure accuracy.  Before sending it out, please make sure it cleanly applies to the `master` branch head.  If you are preparing work based on the "dev" branch, that is fine, but please mark it as such.
+Please make sure your commit does not add commented-out debugging code or include any extra files which do not relate to what your commit is trying to achieve. Make sure to review your commit after generating it to ensure accuracy.  Before sending it out, please make sure it cleanly applies to the `master` branch head.  If you are preparing work based on the `dev` branch, that is fine, but please mark it as such.
 
 ## Commit flow
 
